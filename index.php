@@ -42,5 +42,9 @@ add_action(
 		if ( ! in_array( 'password-reset-protection', $disabled_modules, true ) ) {
 			require_once 'modules/password-reset-protection.php';
 		}
+
+		if ( ! in_array( 'environment-robots', $disabled_modules, true ) ) {
+			require_once 'modules/environment-robots.php';
+		}
 	}
 );
