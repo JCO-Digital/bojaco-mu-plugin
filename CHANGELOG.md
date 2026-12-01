@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.5.0 (2026-12-01)
+
+#### Features
+
+- keep non-production sites out of search engines (7c886c0)
+
 ### 1.4.2 (2026-11-20)
 
 #### Bug Fixes
